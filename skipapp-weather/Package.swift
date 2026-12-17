@@ -20,10 +20,10 @@ let package = Package(
         .library(name: "SkipWeatherModel", type: .dynamic, targets: ["SkipWeatherModel"]),
     ],
     dependencies: [
-        .package(url: "https://source.skip.tools/skip.git", from: "0.7.25"),
-        .package(url: "https://source.skip.tools/skip-ui.git", from: "0.0.0"),
-        .package(url: "https://source.skip.tools/skip-foundation.git", from: "0.0.0"),
-        .package(url: "https://source.skip.tools/skip-model.git", from: "0.0.0")
+        .package(url: "https://github.com/skiptools/skip.git", from: "0.7.25"),
+        .package(url: "https://github.com/skiptools/skip-ui.git", from: "0.0.0"),
+        .package(url: "https://github.com/skiptools/skip-foundation.git", from: "0.0.0"),
+        .package(url: "https://github.com/skiptools/skip-model.git", from: "0.0.0")
     ],
     targets: [
         .target(name: "SkipWeather", dependencies: ["SkipWeatherModel"] + (zero ? [] : [.product(name: "SkipUI", package: "skip-ui")]), resources: [.process("Resources")], plugins: skipstone),
