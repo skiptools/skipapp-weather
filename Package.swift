@@ -16,12 +16,12 @@ let package = Package(
         .library(name: "SkipWeatherModel", targets: ["SkipWeatherModel"]),
     ],
     dependencies: [
-        .package(url: "https://source.skip.tools/skip.git", from: "1.4.0"),
-        .package(url: "https://source.skip.tools/skip-ui.git", from: "1.0.0"),
-        .package(url: "https://source.skip.tools/skip-foundation.git", from: "1.0.0"),
-        .package(url: "https://source.skip.tools/skip-model.git", from: "1.0.0"),
-        .package(url: "https://source.skip.tools/skip-device.git", "0.0.0"..<"1.0.0"),
-        .package(url: "https://source.skip.tools/skip-kit.git", from: "1.0.0")
+        .package(url: "https://github.com/skiptools/skip.git", from: "1.4.0"),
+        .package(url: "https://github.com/skiptools/skip-ui.git", from: "1.0.0"),
+        .package(url: "https://github.com/skiptools/skip-foundation.git", from: "1.0.0"),
+        .package(url: "https://github.com/skiptools/skip-model.git", from: "1.0.0"),
+        .package(url: "https://github.com/skiptools/skip-device.git", "0.0.0"..<"1.0.0"),
+        .package(url: "https://github.com/skiptools/skip-kit.git", from: "1.0.0")
     ],
     targets: [
         .target(name: "SkipWeather", dependencies: [
